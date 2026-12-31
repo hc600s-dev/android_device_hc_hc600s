@@ -13,6 +13,13 @@ untouched**.
 > LineageOS is a trademark of its respective owner; the name is used only to
 > describe compatibility.
 
+## Links
+
+- Documentation: <https://github.com/hc600s-dev/hc600s-docs>
+- Tools and framework patch: <https://github.com/hc600s-dev/hc600s-tools>
+- Release v1.0.0 (source archive + SHA256SUMS): <https://github.com/hc600s-dev/android_device_hc_hc600s/releases/tag/v1.0.0>
+- 123pan mirror (plain open-source snapshot + docs): <https://1644411.share.123pan.cn/123pan/7bLA-ljDa3>
+
 ## Status
 
 - LineageOS 18.1 boots on hardware (`sys.boot_completed=1`, SELinux Enforcing).
