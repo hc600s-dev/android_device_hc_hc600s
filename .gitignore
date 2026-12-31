@@ -1,0 +1,29 @@
+# --- Extracted OEM binaries: NEVER commit ---
+*.apk
+*.so
+*.img
+*.bin
+*.tar
+*.tar.gz
+*.zip
+*.7z
+prebuilt/HCKeyboardHelper/*.apk
+prebuilt/NlscanLibs/*.so
+prebuilts/kernel
+prebuilts/dtb.img
+prebuilts/dtbo.img
+
+# --- Private / local artifacts ---
+logs/
+backups/
+out/
+*.log
+keystore*
+*.jks
+*.keystore
+.env
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+*.swp

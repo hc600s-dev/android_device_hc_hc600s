@@ -1,0 +1,13 @@
+// Stock HC600S keyboard helper (com.hc.hckeyboardhelper, v2.3.5 code 53).
+// Patched dex: HelperConfig defaults match stock HC600S prefs so a fresh
+// install enables the helper and scanner broadcast output without seeding.
+// Re-signed with a dedicated key (not platform key -> stays untrusted_app).
+android_app_import {
+    name: "HCKeyboardHelper",
+    apk: "HCKeyboardHelper.apk",
+    presigned: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}

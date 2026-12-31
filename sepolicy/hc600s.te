@@ -1,0 +1,19 @@
+# SPDX-FileCopyrightText: 2026 The HC600S LineageOS Port Contributors
+# SPDX-License-Identifier: Apache-2.0
+#
+# HC600S device-specific SELinux policy (system_ext private policy)
+
+# /dev/iodev: HC600S barcode scanner power/control node (I2C/GPIO ioctls used
+# by libSerialPortHc.so / HcPowerCtrl in com.hc.hckeyboardhelper).
+# Stock labels it with the generic "device" type, which app domains cannot
+# write due to MLS constraints. Give it a dedicated mlstrustedobject type and
+# allow the stock keyboard helper (runs as untrusted_app, targetSdk 30) to use it.
+type iodev_device, dev_type, mlstrustedobject;
+
+allow untrusted_app iodev_device:chr_file { read write open ioctl getattr lock map };
+
+# NOTE: system_suspend's ~87 wakeup sysfs denials per boot are NOT fixable in
+# platform policy: allowing sysfs:dir read only exposes file reads that hit
+# the coredomain neverallow (system/sepolicy/private/coredomain.te:99), and
+# sysfs_batteryinfo:file is blocked by the full_treble neverallow too.
+# The vendor sysfs nodes are unlabeled (generic sysfs), so leave this noise.

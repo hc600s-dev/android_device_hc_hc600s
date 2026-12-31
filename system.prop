@@ -1,0 +1,53 @@
+# Audio
+ro.audio.silent=0
+
+# Display
+ro.opengles.version=196610
+
+# Wi-Fi
+ro.wifi.channels=
+wifi.direct.interface=p2p0
+wifi.interface=wlan0
+wifi.tethering.interface=ap0
+
+# Miscellaneous
+Build.BRAND=MTK
+mediatek.wlan.ctia=0
+net.bt.name=Android
+persist.sys.cpu.show_core=0
+persist.sys.cpu.show_freq=0
+persist.sys.cpu.show_model=0
+persist.sys.rm.gesture_somat=true
+persist.sys.setting.show.brand=0
+persist.sys.setting.show.cpu=0
+persist.sys.setting.show.ram=0
+persist.sys.setting.show.rom=0
+persist.sys.setting.show.screen=0
+persist.sys.setting.show.size=0
+qemu.hw.mainkeys=1
+ro.camera.sound.forced=0
+ro.config.ringtone=Default_Ring.ogg
+ro.display.landscape=0
+ro.iorapd.enable=false
+ro.kernel.zio=38,108,105,16
+ro.lz.def.mtp.connect=1
+ro.lz.open.all.permission=1
+ro.lz.sf_lcd.height=800
+ro.lz.sf_lcd_width=480
+ro.mediatek.wlan.p2p=1
+ro.mediatek.wlan.wsc=1
+ro.minui.default_rotation=ROTATION_NONE
+ro.mtk_perf_fast_start_win=1
+ro.mtk_perf_response_time=1
+ro.mtk_perf_simple_start_win=1
+ro.product.custom_brand=HC600S
+ro.sys.usb.bicr=no
+ro.sys.usb.charging.only=yes
+ro.sys.usb.mtp.whql.enable=0
+ro.sys.usb.storage.type=mtp
+ro.zygote.preload.enable=0
+sys.ipo.disable=1
+sys.ipo.pwrdncap=2
+vendor.rild.libargs=-d /dev/ttyC0
+vendor.rild.libpath=mtk-ril.so
+
