@@ -3,15 +3,31 @@
 *.so
 *.img
 *.bin
+*.elf
+*.fw
+*.pac
+*.mbn
+*.dex
+*.odex
+*.vdex
+*.oat
+*.jar
+*.class
 *.tar
 *.tar.gz
+*.tgz
 *.zip
+*.bz2
+*.xz
 *.7z
+*.rar
 prebuilt/HCKeyboardHelper/*.apk
 prebuilt/NlscanLibs/*.so
 prebuilts/kernel
 prebuilts/dtb.img
 prebuilts/dtbo.img
+preloader*
+*.img
 
 # --- Private / local artifacts ---
 logs/
@@ -21,7 +37,19 @@ out/
 keystore*
 *.jks
 *.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.der
+*.db
+*.sqlite
+*.sqlite3
+*.bak
 .env
+.env.*
+__pycache__/
+*.pyc
 
 # --- OS / editor noise ---
 .DS_Store

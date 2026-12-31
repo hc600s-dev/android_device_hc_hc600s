@@ -1,16 +1,19 @@
 HC600S LineageOS 18.1 Port (Unofficial)
 Copyright 2026 The HC600S LineageOS Port Contributors
 
-Licensed under the Apache License, Version 2.0 (see LICENSE).
+Apache License, Version 2.0 (see LICENSE).
+
+License scope: the Apache-2.0 grant in this repository applies to the
+original files identified as Apache-2.0 in PROVENANCE.md, and to the
+original portions of mixed files. Files marked "no license claimed" or
+"functional configuration data" in PROVENANCE.md are derived from HC600S
+stock firmware / third-party material, are included only for
+interoperability, and are NOT licensed under Apache-2.0; copyright remains
+with their respective owners.
 
 This repository contains or is derived from:
 - LineageOS project files (Apache-2.0) — https://github.com/LineageOS
 - Android Open Source Project files (Apache-2.0) — https://source.android.com
 
-Files under rootdir/etc/ and vendor interface data in manifest.xml are
-functional configuration derived from HC600S stock firmware, included solely
-for interoperability. Copyright remains with the respective owners; no
-license is claimed over such third-party material.
-
 No proprietary vendor binaries (APK / SO / kernel / firmware / ROM images)
-are distributed in this repository.
+are distributed in this repository. No warranty is given; see LICENSE.

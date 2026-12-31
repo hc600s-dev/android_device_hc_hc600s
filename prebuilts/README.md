@@ -27,8 +27,10 @@ kernel/ramdisk/dtb/dtbo offsets, `TARGET_FORCE_PREBUILT_KERNEL := true`.
 
 ## Why not ship them here?
 
-The kernel/dtb/dtbo are GPL-2.0 vendor binaries from the stock firmware.
-Their exact corresponding source is not publicly available (see
-`hc600s-docs/kernel-research/README.md`), so redistributing the binaries
-would create a GPL compliance problem. Extract them from your own copy of
-the firmware instead.
+The kernel/dtb/dtbo are GPL-2.0 vendor binaries and this project does not
+redistribute them. No public location of the exact corresponding source
+was found (see `hc600s-docs/kernel-research/README.md`); owners of the
+vendor firmware can ask their supplier for it (template in
+`hc600s-docs/kernel-research/gpl-request-template.txt`). Extract them
+from your own copy of the firmware instead. This is a statement about
+what this repository contains, not a legal opinion about third parties.
